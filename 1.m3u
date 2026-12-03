@@ -7,6 +7,8 @@ http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 group-title="ФИЛЬМЫ 🎞", Союзный HD
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞",Кино 1 International
+http://kino-1.catcast.tv/content/38617/index.m3u8
 
 #EXTINF:-1 group-title="ФИЛЬМЫ 🎞",Мосфильм. Золотая коллекция
 http://85.117.61.84/mosfilm/index.m3u8
@@ -773,151 +775,50 @@ http://cdn.adultiptv.net/lesbian.m3u8
 #EXTINF:-1 group-title="18+",Gay
 http://cdn.adultiptv.net/gay.m3u8
 
-#EXTINF:-1 group-title="18+",HUSTLER HD
-http://aneqwvp.top:8080/vip2281787900896/9badd3a20791/158501
-#EXTINF:-1 group-title="18+",BLUE HUSTLER
-http://aneqwvp.top:8080/vip2281787900896/9badd3a20791/158502
-#EXTINF:-1 group-title="18+",VIVID RED HD
-http://aneqwvp.top:8080/vip2281787900896/9badd3a20791/158503
-#EXTINF:-1 group-title="18+",DORCEL TV
-http://aneqwvp.top:8080/vip2281787900896/9badd3a20791/158504
-#EXTINF:-1 group-title="18+",DORCEL XXX
-http://aneqwvp.top:8080/vip2281787900896/9badd3a20791/158505
-#EXTINF:-1 group-title="18+",BABES TV
-http://aneqwvp.top:8080/vip2281787900896/9badd3a20791/158506
-#EXTINF:-1 group-title="18+",RUSSIAN NIGHT
-http://aneqwvp.top:8080/vip2281787900896/9badd3a20791/158507
-#EXTINF:-1 group-title="18+",XY MAX
-http://aneqwvp.top:8080/vip2281787900896/9badd3a20791/15850844
-
-#EXTINF:0 tvg-id="1684" tvg-logo="http://epg.cdntv.online/img/1684.png" group-title="18+", EroLuxe 60FPS
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1684.m3u8
-#EXTINF:0 tvg-id="1685" tvg-logo="http://epg.cdntv.online/img/1685.png" group-title="18+", EroLuxe Anal
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1685.m3u8
-#EXTINF:0 tvg-id="1686" tvg-logo="http://epg.cdntv.online/img/1686.png" group-title="18+", EroLuxe Blondes
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1686.m3u8
-#EXTINF:0 tvg-id="1687" tvg-logo="http://epg.cdntv.online/img/1687.png" group-title="18+", EroLuxe Blowjob
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1687.m3u8
-#EXTINF:0 tvg-id="1688" tvg-logo="http://epg.cdntv.online/img/1688.png" group-title="18+", EroLuxe Cinema
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1688.m3u8
-#EXTINF:0 tvg-id="1689" tvg-logo="http://epg.cdntv.online/img/1689.png" group-title="18+", EroLuxe Cosplay
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1689.m3u8
-#EXTINF:0 tvg-id="1690" tvg-logo="http://epg.cdntv.online/img/1690.png" group-title="18+", EroLuxe Ebony
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1690.m3u8
-#EXTINF:0 tvg-id="1691" tvg-logo="http://epg.cdntv.online/img/1691.png" group-title="18+", EroLuxe Gays
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1691.m3u8
-#EXTINF:0 tvg-id="1692" tvg-logo="http://epg.cdntv.online/img/1692.png" group-title="18+", EroLuxe Gloryhole
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1692.m3u8
-#EXTINF:0 tvg-id="1693" tvg-logo="http://epg.cdntv.online/img/1693.png" group-title="18+", EroLuxe Henati
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1693.m3u8
-#EXTINF:0 tvg-id="1694" tvg-logo="http://epg.cdntv.online/img/1694.png" group-title="18+", EroLuxe Japanese
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1694.m3u8
-#EXTINF:0 tvg-id="1695" tvg-logo="http://epg.cdntv.online/img/1695.png" group-title="18+", EroLuxe Lesbians
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1695.m3u8
-#EXTINF:0 tvg-id="1696" tvg-logo="http://epg.cdntv.online/img/1696.png" group-title="18+", EroLuxe Massage
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1696.m3u8
-#EXTINF:0 tvg-id="1697" tvg-logo="http://epg.cdntv.online/img/1697.png" group-title="18+", EroLuxe Milf
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1697.m3u8
-#EXTINF:0 tvg-id="1698" tvg-logo="http://epg.cdntv.online/img/1698.png" group-title="18+", EroLuxe Russian Teens
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1698.m3u8
-#EXTINF:0 tvg-id="1699" tvg-logo="http://epg.cdntv.online/img/1699.png" group-title="18+", EroLuxe Orgy
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1699.m3u8
-#EXTINF:0 tvg-id="1700" tvg-logo="http://epg.cdntv.online/img/1700.png" group-title="18+", EroLuxe Pregnant
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1700.m3u8
-#EXTINF:0 tvg-id="1701" tvg-logo="http://epg.cdntv.online/img/1701.png" group-title="18+", EroLuxe Shemales
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1701.m3u8
-#EXTINF:0 tvg-id="1702" tvg-logo="http://epg.cdntv.online/img/1702.png" group-title="18+", EroLuxe Solo
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1702.m3u8
-#EXTINF:0 tvg-id="1703" tvg-logo="http://epg.cdntv.online/img/1703.png" group-title="18+", EroLuxe Step Family
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1703.m3u8
-#EXTINF:0 tvg-id="1704" tvg-logo="http://epg.cdntv.online/img/1704.png" group-title="18+", EroLuxe 4K UHD
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1704.m3u8
-#EXTINF:0 tvg-id="1705" tvg-logo="http://epg.cdntv.online/img/1705.png" group-title="18+", EroLuxe VIP 4K 60FPS
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1705.m3u8
-#EXTINF:0 tvg-id="1706" tvg-logo="http://epg.cdntv.online/img/1706.png" group-title="18+", EroLuxe BBW
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1706.m3u8
-#EXTINF:0 tvg-id="1707" tvg-logo="http://epg.cdntv.online/img/1707.png" group-title="18+", EroLuxe BabySitter
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1707.m3u8
-#EXTINF:0 tvg-id="1708" tvg-logo="http://epg.cdntv.online/img/1708.png" group-title="18+", EroLuxe BDSM
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1708.m3u8
-#EXTINF:0 tvg-id="1709" tvg-logo="http://epg.cdntv.online/img/1709.png" group-title="18+", EroLuxe Big Cock
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1709.m3u8
-#EXTINF:0 tvg-id="1710" tvg-logo="http://epg.cdntv.online/img/1710.png" group-title="18+", EroLuxe Brunette
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1710.m3u8
-#EXTINF:0 tvg-id="1711" tvg-logo="http://epg.cdntv.online/img/1711.png" group-title="18+", EroLuxe CheerLeader
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1711.m3u8
-#EXTINF:0 tvg-id="1712" tvg-logo="http://epg.cdntv.online/img/1712.png" group-title="18+", EroLuxe Cuckold
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1712.m3u8
-#EXTINF:0 tvg-id="1713" tvg-logo="http://epg.cdntv.online/img/1713.png" group-title="18+", EroLuxe Creampie
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1713.m3u8
-#EXTINF:0 tvg-id="1714" tvg-logo="http://epg.cdntv.online/img/1714.png" group-title="18+", EroLuxe Fake Taxi
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1714.m3u8
-#EXTINF:0 tvg-id="1715" tvg-logo="http://epg.cdntv.online/img/1715.png" group-title="18+", EroLuxe Foot Fetish
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1715.m3u8
-#EXTINF:0 tvg-id="1716" tvg-logo="http://epg.cdntv.online/img/1716.png" group-title="18+", EroLuxe Fisting
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1716.m3u8
-#EXTINF:0 tvg-id="1717" tvg-logo="http://epg.cdntv.online/img/1717.png" group-title="18+", EroLuxe GangBang
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1717.m3u8
-#EXTINF:0 tvg-id="1718" tvg-logo="http://epg.cdntv.online/img/1718.png" group-title="18+", EroLuxe Parody
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1718.m3u8
-#EXTINF:0 tvg-id="1719" tvg-logo="http://epg.cdntv.online/img/1719.png" group-title="18+", EroLuxe POV
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1719.m3u8
-#EXTINF:0 tvg-id="1720" tvg-logo="http://epg.cdntv.online/img/1720.png" group-title="18+", EroLuxe Public Agent
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1720.m3u8
-#EXTINF:0 tvg-id="1721" tvg-logo="http://epg.cdntv.online/img/1721.png" group-title="18+", EroLuxe RedHeads
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1721.m3u8
-#EXTINF:0 tvg-id="1722" tvg-logo="http://epg.cdntv.online/img/1722.png" group-title="18+", EroLuxe Schoolgirl
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1722.m3u8
-#EXTINF:0 tvg-id="1723" tvg-logo="http://epg.cdntv.online/img/1723.png" group-title="18+", EroLuxe Asian
-#EXTGRP:18+
-http://cdntv.online/hls/6kwispjyn892/1723.m3u8
-
-
-
-
-
-
-
-
+#EXTINF:-1 group-title="18+",Обмен Жёнами
+https://video2.tizam.cc/files/2395425/shared_wives__obmen_zhyonami.mp4
+#EXTINF:-1 group-title="18+",Обрызганные
+https://video2.tizam.cc/files/2156562/bryzgayushchie_kolty___spritzende_colts.mp4
+#EXTINF:-1 group-title="18+",Одна в большом городе
+https://video2.tizam.cc/files/2350656/odna_v_bolshom_gorode.mp4
+#EXTINF:-1 group-title="18+",Опасный секс
+https://video2.tizam.cc/files/2299434/dangerous_sex___opasnyy_seks__2006.mp4
+#EXTINF:-1 group-title="18+",Остров удовольствий
+https://video2.tizam.cc/files/1614450/ostrov_udovolstviy.mp4
+#EXTINF:-1 group-title="18+",Отцовские радости
+https://video2.tizam.cc/files/1985146/vom_vater_beim_ficken_beobachtet__s_perevodom.mp4
+#EXTINF:-1 group-title="18+",Отчаянная
+https://video2.tizam.cc/files/1219957/desperate.mp4
+#EXTINF:-1 group-title="18+",Падший
+https://video2.tizam.cc/files/2301950/padshiy__fallen_2008__s_russkim_perevodom.mp4
+#EXTINF:-1 group-title="18+",Пассажир 69
+https://video2.tizam.cc/files/2306628/passazhir_69.mp4
+#EXTINF:-1 group-title="18+",Первоклассные задницы
+https://video2.tizam.cc/files/2102101/pervoklassnye_zadnitsy_weltklasse_arsche.mp4
+#EXTINF:-1 group-title="18+",Первоклассные задницы 2
+https://video2.tizam.cc/files/2399082/weltklasse_arsche_2.mp4
+#EXTINF:-1 group-title="18+",Пирамида 3
+https://video2.tizam.cc/files/1406950/piramida_3__1996.mp4
+#EXTINF:-1 group-title="18+",Плохая компания
+https://video2.tizam.cc/kino/plohaya_kompaniya_1991.mp4
+#EXTINF:-1 group-title="18+",Пневматическая Джоанна
+https://video2.tizam.cc/files/2420137/joannie_pneumatic.mp4
+#EXTINF:-1 group-title="18+",Повелительница слонов
+https://video2.tizam.cc/files/2102617/povelitelnitsa_slonov.mp4
+#EXTINF:-1 group-title="18+",Погружение
+https://video2.tizam.cc/films/Upload-rus.mp4
+#EXTINF:-1 group-title="18+",Под знаком скорпиона
+https://video2.tizam.cc/files/2143879/i_skorpionens_tegn.mp4
+#EXTINF:-1 group-title="18+",Подарки к Совершеннолетию
+https://video2.tizam.cc/files/1607835/podarki_k_sovershennoletiyu.mp4
+#EXTINF:-1 group-title="18+",Поп Звезда
+https://video2.tizam.cc/vk/Pop-Star.mp4
+#EXTINF:-1 group-title="18+",Порно Бойня
+https://video2.tizam.cc/files/1655057/porno_holocaust.mp4
+#EXTINF:-1 group-title="18+",Порно олимпиада - Анальные Игры
+https://video2.tizam.cc/files/2311893/porno_olimpiada___analnye_igry.mp4
+#EXTINF:-1 group-title="18+",Порношик 18 Алетта
+https://video2.tizam.cc/files/1529504/pornoshik_18___aletta.mp4
 
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/p6gZ2BXn/image-4.png" tvg-id="" group-title="🔴 Кинозалы 🔴", Своя Игра
