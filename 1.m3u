@@ -16,6 +16,25 @@ http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1 tvg-id="scream" tvg-name="Scream HD" group-title="ФИЛЬМЫ 🎞" audio-track="rus",Scream HD
 http://88.218.242.237:8001/Scream_HD
 
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞",Смотрим 100% Горького
+https://stream.smotrim.ru/hls3/fasttv07/playlist.m3u8?entity=channel&id=987&sign=068d9e19b5e2c691f86307d1f36b6f78
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞",Смотрим 100% к 1
+https://stream.smotrim.ru/hls3/fasttv08/playlist.m3u8?entity=channel&id=988&sign=0c3243bc91d0b7cd23688d61c7a98d08
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞" tvg-id="smotrim-100-lubov",Смотрим 100% Любовь
+https://stream.smotrim.ru/hls3/fasttv01/playlist.m3u8?entity=channel&id=394&sign=c87e698e917734d17feb8a476630eb24
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞" tvg-id="smotrim-100-fakty",Смотрим 100% Факты
+https://stream.smotrim.ru/hls3/fasttv06/playlist.m3u8?entity=channel&id=395&sign=1dc4ca8fb01e025545b0e6e70164cbf6
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞" tvg-id="smotrim-100-klassika",Смотрим 100% Классика
+https://stream.smotrim.ru/hls3/fasttv03/playlist.m3u8?entity=channel&id=396&sign=cdfd92654242e9941ad31b03459fd34b
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞" tvg-id="smotrim-100-muzhskoe",Смотрим 100% Мужское
+https://stream.smotrim.ru/hls3/fasttv02/playlist.m3u8?entity=channel&id=398&sign=2511a45ee2ce6981dce0de5a9e423490
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞" tvg-id="smotrim-100-prazdnik",Смотрим 100% Праздник
+https://stream.smotrim.ru/hls3/fasttv04/playlist.m3u8?entity=channel&id=399&sign=8e6c4c2402fda78775905b18525359fa
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞" tvg-id="smotrim-100-detskoe",Смотрим 100% Детское
+https://stream.smotrim.ru/hls3/fasttv05/playlist.m3u8?entity=channel&id=397&sign=3f2815ff49d992157fb3d2e817d17cfa
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞" tvg-id="chestny-detektiv",Честный детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="https://www.cityeden.info/logotv/kinoazija_logotip.png" tvg-id="cityedem-kinoazia" group-title="ФИЛЬМЫ 🎞", Сити Эдем - КиноАзия
 https://cityeden.catcast.tv/content/34393/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.cityeden.info/logotv/logotip_kinoart.png" tvg-id="no_epg_cinema" group-title="ФИЛЬМЫ 🎞", Сити Эдем - КиноАрт
