@@ -15,10 +15,8 @@ http://85.117.61.84/mosfilm/index.m3u8
 http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1 tvg-id="scream" tvg-name="Scream HD" group-title="ФИЛЬМЫ 🎞" audio-track="rus",Scream HD
 http://88.218.242.237:8001/Scream_HD
-#EXTINF:-1 group-title="ФИЛЬМЫ 🎞",kinoman
+#EXTINF:-1 group-title="ФИЛЬМЫ 🎞",Киноман
 http://88.218.242.237:8001/kinoman
-#EXTINF:-1 group-title="ФИЛЬМЫ 🎞",magnat HD
-http://88.218.242.237:8001/Magnat_HD
 #EXTINF:-1 group-title="ФИЛЬМЫ 🎞",suspense HD
 http://88.218.242.237:8001/Suspense_HD
 #EXTINF:-1 group-title="ФИЛЬМЫ 🎞",romance HD
@@ -686,11 +684,11 @@ http://176.113.48.221:8986/33
 http://176.113.48.221:8986/34
 #EXTINF:-1 group-title="176",Дом Кино
 http://176.113.48.221:8986/36
-#EXTINF:-1 group-title="176",Бестселлер
+#EXTINF:-1 group-title="176",Русский Бестселлер
 http://176.113.48.221:8986/44
-#EXTINF:-1 group-title="176",Детектив
+#EXTINF:-1 group-title="176",Русский Детектив
 http://176.113.48.221:8986/45
-#EXTINF:-1 group-title="176",Роман
+#EXTINF:-1 group-title="176",Русский Роман
 http://176.113.48.221:8986/43
 #EXTINF:-1 group-title="176",Любимое Кино
 http://176.113.48.221:8986/129
@@ -708,7 +706,7 @@ http://176.113.48.221:8986/87
 http://176.113.48.221:8986/98
 #EXTINF:-1 group-title="176",viju+ Planet HD
 http://176.113.48.221:8986/116
-#EXTINF:-1 group-title="176",viju+ Planet HD р
+#EXTINF:-1 group-title="176",viju+ Planet HD 
 http://176.113.48.221:8986/31
 #EXTINF:-1 group-title="176",viju History
 http://176.113.48.221:8986/40
